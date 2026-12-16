@@ -11,7 +11,7 @@ Complete the six core hardware modules and design, simulate, verify and synthesi
 
 | Module | Folder | Status |
 | --- | --- | --- |
-| Core module 01 | [m01/](m01/) | Not started |
+| Core module 01 | [m01/](m01/) | Started |
 | Core module 02 | [m02/](m02/) | Not started |
 | Core module 03 | [m03/](m03/) | Not started |
 | Core module 04 | [m04/](m04/) | Not started |
